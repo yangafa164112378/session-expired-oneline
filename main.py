@@ -3,6 +3,7 @@
 
 Prints exactly one line (117 chars), a funny/painful rewrite of
 "your session has expired, please log in again".
+Judged on comic timing first, then originality and economy of words.
 """
 
 LINE = "Your session has expired. Please log in again \u2014 even this website forgot you, and it only met you twenty minutes ago."
